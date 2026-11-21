@@ -112,8 +112,10 @@ body:not(.home) .site-footer { margin-top: 74px; border-top: 1px solid var(--rul
 .publication-venue { font-size: 0.75rem; margin-top: 6px; }
 .publication-venue cite { color: var(--accent); }
 .publication-source { display: inline-block; font-size: 0.6875rem; color: var(--muted); margin-top: 5px; overflow-wrap: anywhere; }
-.preprints-section, .events-section { margin-top: 36px; }
+.preprints-section, .events-section, .problem-section { margin-top: 36px; }
 .events-intro { font-size: 0.9375rem; margin-bottom: 24px; }
+.problem-description { border-top: 1px solid var(--rule); padding-top: 24px; font-size: 0.9375rem; }
+.problem-description p + p { margin-top: 1em; }
 .preprint-list li { border-top: 1px solid var(--rule); padding-block: 23px; }
 .seminar { border-top: 1px solid var(--rule); padding-block: 24px; }
 .seminar .eyebrow { color: var(--accent); margin-bottom: 8px; }
